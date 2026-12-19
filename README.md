@@ -193,14 +193,15 @@ npm run test:coverage
 
 
 
+
 ## 📊 Code Coverage
 
 | Category   | Coverage |
 |------------|----------|
 | Lines      | 6.03% |
 | Statements | 6.03% |
-| Functions  | 14.89% |
-| Branches   | 39.33% |
+| Functions  | 15.6% |
+| Branches   | 39.58% |
 
 Last updated: 2026-12-19
 ## 📦 Building for Production
