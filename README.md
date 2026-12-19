@@ -8,7 +8,7 @@
 [![shadcn/ui](https://img.shields.io/badge/shadcn/ui-latest-black)](https://ui.shadcn.com/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)
 ![Code Coverage](https://img.shields.io/badge/Coverage-17%25-red)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2025--05--05-blue)](LICENSE)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--19-blue)](LICENSE)
 
 A modern, responsive admin portal template system with authentication, session management, data visualization, and user management features.
 
@@ -192,6 +192,7 @@ npm run test:coverage
 
 
 
+
 ## 📊 Code Coverage
 
 | Category   | Coverage |
@@ -201,7 +202,7 @@ npm run test:coverage
 | Functions  | 14.89% |
 | Branches   | 39.33% |
 
-Last updated: 2025-05-05
+Last updated: 2026-12-19
 ## 📦 Building for Production
 
 ```bash
